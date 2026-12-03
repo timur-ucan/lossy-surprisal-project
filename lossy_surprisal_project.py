@@ -70,7 +70,7 @@ def _():
 def _(mo):
     mo.md(r"""
     ### Interpretation
-    *See the rendered output from the preceding cell.*
+    ![Retention probability plot](attachment:image.png)
 
     `Retention probability plot`
 
@@ -284,7 +284,7 @@ def _(Path, display, pd, plt, sys):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![Natural Stories AOI distance distribution](attachment:image.png)
     """)
 
 
@@ -379,7 +379,7 @@ def _(pd, plt, project_root_1):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![StructuralCost AOI distance distribution](attachment:image.png)
     """)
 
 
@@ -406,7 +406,7 @@ def _(pd, plt, project_root_1, structural_distance_counts):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![AOI distance comparison between datasets](attachment:image.png)
     """)
 
 
@@ -557,7 +557,7 @@ def _(display, main_verb_surprisal, pd, plt, project_root_1):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![StructuralCost control surprisal by distance](attachment:image.png)
     """)
 
 
@@ -750,7 +750,7 @@ def _(Path, display, pd, plt):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![Natural Stories log-likelihood gain by forgetting rate](attachment:image.png)
     """)
 
 
@@ -848,7 +848,7 @@ def _(Path, display, pd, plt):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![StructuralCost log-likelihood gain by forgetting rate](attachment:image.png)
     """)
 
 
@@ -965,7 +965,7 @@ def _(Path, pd, plt):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    *See the rendered output from the preceding cell.*
+    ![Natural Stories and StructuralCost log-likelihood curves](attachment:image.png)
     """)
 
 
@@ -1045,7 +1045,7 @@ def _(mo):
 
     These values are means of the estimated per-word SEs across the 200 targets. For each word, the sample SD was estimated from 200 independently sampled surprisal scores; the entries for S = 10 and 50 use the same variance estimate scaled by 1/sqrt(S), not separate repeated experiments. Median SEs show the same pattern (λ = 2: 1.0594, 0.4738, 0.2369 bits; λ = 8: 0.7747, 0.3464, 0.1732 bits).
 
-    *See the rendered output from the preceding cell.*
+    ![Mean per-word Monte Carlo standard error by sample count](attachment:exercise-a-se.png)
 
     Words with the largest observed score variability were **worse,** (zone 196; SD 7.39 bits) at λ = 2 and **it,** (zone 156; SD 6.33 bits) at λ = 8. Other high-variance targets included *Hall,* (zone 100), *clattered* (zone 48), *England,* (zone 10), and *first,* (zone 139). Variability is expected when different deletion patterns retain or remove words that strongly constrain a target: the same target may have very different conditional probabilities in the intact versus thinned context. The ranking is sample- and λ-dependent; rare or context-sensitive words often have larger variance, but rarity alone does not determine it.
     """)
